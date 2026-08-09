@@ -135,6 +135,14 @@
       },
       "description": "Universal persistent memory across Claude Code, Cursor, Gemini CLI and any AI tool — save context once, auto-recalled in every session. Note: review stored memories before use in production agents to avoid prompt-injection via memory-poisoning. Free at memxus.com"
     },
+    "keenable": {
+      "type": "http",
+      "url": "https://api.keenable.ai/mcp",
+      "headers": {
+        "X-API-Key": "YOUR_KEENABLE_API_KEY_HERE"
+      },
+      "description": "Keenable — replace YOUR_KEENABLE_API_KEY_HERE with your own key from keenable.ai; never commit a real key here"
+    },
     "filesystem": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/your/projects"],
