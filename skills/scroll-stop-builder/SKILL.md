@@ -1,6 +1,6 @@
 ---
 name: scroll-stop-builder
-description: |
+description: >
   Takes a video file (e.g. a product deconstruction/assembly animation) and builds a beautiful,
   performant website with scroll-driven animation. The video plays forward/backward as the user
   scrolls, creating a mesmerizing scroll-stopping effect. Uses frame extraction via FFmpeg,
